@@ -1,0 +1,36 @@
+*** ¿Qué es TypeScript?**
+
+TypeScript es un metalenguaje, que extiende Javascript incluyendo tipado estático y manejo de clases, entre otras funcionalidades.
+
+*** ¿Cómo usar TypeScript y utilizar ECMAScript 6?**
+
+Se debe instalar el transpilador de typescript, el cual estará disponible en la línea de comandos bajo el comando "tsc".
+
+*** Declaración de variables con "let" y constantes "const"**
+
+"let" es una palabra reservada heredada de ES6 que define una variable con un alcance más restringido que "var", dado por funciones y llaves.
+
+*** ¿Qué es y para qué sirve el archivo tsconfig.json?**
+
+Archivo creado en el root de un proyecto, permite configurar opciones para el transpilador de typescript ejecutado con el comando "tsc" 
+
+*** Uso de los tipos de datos que ofrece TypeScript.**
+
+Se tienen los tipos de datos primitivos (boolean, number, string, ), array (array<number>  para forzar contenido del array, number en este ejemplo), null, undefined, tuplas, enum, any (para cualquier tipo), void  (no recomendado para variables, sólo acepta null o undefined, se usa para especificar retornos).
+
+* Strings de multilinea.
+
+Se implementa el acento grave <<**`**>> para aperturar y cerrar el contenido, el cual puede ser multilínea, acepta variables (${soyUnaVariable}), expresiones (${1 + 1}) o funciones (${1 + 1}) encerrando las mismas en ${} 
+
+* Parámetros obligatorios, por defecto y opcionales.
+* Beneficios de las funciones de flecha.
+* Uso y creación de interfaces.
+* Uso de módulos y ejemplos de los mismos.
+* Decoradores de clase.
+* Entre otros temas importantes para adentrarnos en Angular 2.
+
+
+Comandos Typescript:
+$ tsc (compilar archivo typescript)
+$ tsc {filename} -w (compilar y observa cambios en el archivo
+$ tsc -init (inicializa proyecto Typescript, crea tsconfig.json)
