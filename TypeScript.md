@@ -26,30 +26,46 @@ Se implementa el acento grave <<**`**>> para aperturar y cerrar el contenido, el
 
 En parámetros de funcion, con ":" definir tipo de dato:
 
-`function prueba(mensaje:string) {}`
+```javascript
+function prueba(mensaje:string) {
+}
+```
 
 Acepta parámetros por defecto:
 
-`function prueba(mensaje:string = 'Hola') {}`
+```javascript
+function prueba(mensaje:string = 'Hola') {
+}
+```
 
 Y parámetro opcional:
 
-`function prueba(mensaje:string, otro?:string) {}`
+```javascript
+function prueba(mensaje:string, otro?:string) {
+}
+```
 
 **Beneficios de las funciones de flecha.**
 
-Característica de ES6, 
+Característica de ES6
 
-`let sinFlecha = function (a) { return a; }`
+```javascript
+let sinFlecha = function (a) { 
+  return a; 
+}
+```
 
-``
+```javascript
 let conFlecha = (a) => { 
 return a; 
-}``
+}
+```
 
 Retorna la variable "a" si se omiten las llaves
 
-`let conFlechaResumida = a => a;`
+```javascript
+let conFlechaResumida = a => a;
+```
 
 Al usar this dentro de una función flecha no se apunta al objeto global, sino al contexto en donde se está declarando la función flecha, siendo este el funcionamiento del modo estricto "use strict"
 
