@@ -42,7 +42,10 @@ Característica de ES6,
 
 `let sinFlecha = function (a) { return a; }`
 
-`let conFlecha = (a) => { return a; }`
+``
+let conFlecha = (a) => { 
+return a; 
+}``
 
 Retorna la variable "a" si se omiten las llaves
 
