@@ -1,4 +1,3 @@
-
 **Uso y creación de interfaces.**
 
 Typescript mostrará error si se pasa como parámetro a esta función un objeto que no posea la propiedad nombre:
@@ -31,11 +30,3 @@ function ejemplo(obj: InterfazEjemplo) {
 * Decoradores de clase.
 * Entre otros temas importantes para adentrarnos en Angular 2.
 
-
-Comandos Typescript:
-
-`$ tsc (compilar archivo typescript)`
-
-`$ tsc {filename} -w (compilar y observa cambios en el archivo`
-
-`$ tsc -init (inicializa proyecto Typescript, crea tsconfig.json)`
