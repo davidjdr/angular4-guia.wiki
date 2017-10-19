@@ -22,9 +22,38 @@ Se tienen los tipos de datos primitivos (boolean, number, string, ), array (arra
 
 Se implementa el acento grave <<**`**>> para aperturar y cerrar el contenido, el cual puede ser multilínea, acepta variables (${soyUnaVariable}), expresiones (${1 + 1}) o funciones (${hola()}) encerrando las mismas en ${} 
 
-* Parámetros obligatorios, por defecto y opcionales.
-* Beneficios de las funciones de flecha.
-* Uso y creación de interfaces.
+**Parámetros obligatorios, por defecto y opcionales.**
+
+En parámetros de funcion, con ":" definir tipo de dato:
+
+`function prueba(mensaje:string) {}`
+
+Acepta parámetros por defecto:
+
+`function prueba(mensaje:string = 'Hola') {}`
+
+Y parámetro opcional:
+
+`function prueba(mensaje:string, otro?:string) {}`
+
+**Beneficios de las funciones de flecha.**
+
+Característica de ES6, 
+
+`let sinFlecha = function (a) { return a; }`
+
+`let conFlecha = (a) => { return a; }`
+
+Retorna la variable "a" si se omiten las llaves
+
+`let conFlechaResumida = a => a;`
+
+Al usar this dentro de una función flecha no se apunta al objeto global, sino al contexto en donde se está declarando la función flecha, siendo este el funcionamiento del modo estricto "use strict"
+
+**Uso y creación de interfaces.**
+
+
+
 * Uso de módulos y ejemplos de los mismos.
 * Decoradores de clase.
 * Entre otros temas importantes para adentrarnos en Angular 2.
