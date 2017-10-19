@@ -31,9 +31,7 @@ Se implementa el acento grave <<**`**>> para aperturar y cerrar el contenido, el
 
 
 Comandos Typescript:
-`
-$ tsc (compilar archivo typescript)
-$ tsc {filename} -w (compilar y observa cambios en el archivo
-$ tsc -init (inicializa proyecto Typescript, crea tsconfig.json)
-`
+`$ tsc (compilar archivo typescript)`
+`$ tsc {filename} -w (compilar y observa cambios en el archivo`
+`$ tsc -init (inicializa proyecto Typescript, crea tsconfig.json)`
 
