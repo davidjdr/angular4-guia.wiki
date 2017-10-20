@@ -46,4 +46,23 @@ class Carro () {
   }
 }
 ```
+**Decoradores**
 
+Antes del nombre de una clase, se puede colocar @nombreDecador el cual recibirá el constructor de la clase, con la finalidad de realizar alguna acción previa a la construcción de la instancia.
+
+```javascript
+function enchular(constructor:Function) {
+  let enchulado:boolean = true;
+  constructor(enchulado);
+}
+
+@enchular
+class Carro() {
+  constructor(public enchulado:boolean) {
+  }
+
+  estaEnchulado() {
+    return this.enchulado;
+  }
+}
+```
