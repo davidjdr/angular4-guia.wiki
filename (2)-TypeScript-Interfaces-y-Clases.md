@@ -24,9 +24,3 @@ function ejemplo(obj: InterfazEjemplo) {
 	
 }
 ```
-
-
-* Uso de módulos y ejemplos de los mismos.
-* Decoradores de clase.
-* Entre otros temas importantes para adentrarnos en Angular 2.
-
