@@ -24,3 +24,26 @@ function ejemplo(obj: InterfazEjemplo) {
 	
 }
 ```
+**Simplificando asignación de parámetros en el constructor de una clase.**
+
+Este código:
+```javascript
+class Carro () {
+  public marca:string;
+  
+  constructor(marca:string) {
+    this.marca = marca; 
+  }
+}
+```
+Se puede escribir así:
+
+```javascript
+
+class Carro () {
+
+  constructor(public marca:string) {
+  }
+}
+```
+
