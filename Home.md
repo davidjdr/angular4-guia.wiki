@@ -1,6 +1,4 @@
 
 # Angular4-guia wiki!
 
-## Contenido
-
-* [Typescript](https://github.com/davidjdr/angular4-guia/wiki/TypeScript)
+Para navegar por el contenido use el menú a la derecha.
